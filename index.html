@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Бот ассистент для родителей</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+
+<body>
+
+
+<header>
+👶 Бот ассистент для родителей
+</header>
+
+
+
+<div id="toast"></div>
+
+
+
+<main>
+
+
+<section class="card">
+
+
+<h2>👶 Ребёнок</h2>
+
+
+<input id="name"
+placeholder="Имя ребёнка">
+
+
+<input id="birth"
+type="date">
+
+
+<button onclick="addChild()">
+Добавить ребёнка
+</button>
+
+
+<div id="children"></div>
+
+
+</section>
+
+
+
+
+
+<section class="card">
+
+
+<h2>🧠 Умные советы врача</h2>
+
+
+<div id="advice">
+Выберите ребёнка
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section class="card">
+
+
+<h2>💉 Календарь прививок</h2>
+
+
+<div id="calendar"></div>
+
+
+</section>
+
+
+
+
+
+
+<section class="card">
+
+
+<h2>💉 Прививки</h2>
+
+
+<input id="vacName"
+placeholder="Название">
+
+
+<input id="vacDate"
+type="date">
+
+
+<button onclick="addVaccine()">
+Добавить
+</button>
+
+
+<div id="vaccines"></div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="card">
+
+
+<h2>📊 Рост и вес</h2>
+
+
+<input id="height"
+placeholder="Рост">
+
+
+<input id="weight"
+placeholder="Вес">
+
+
+<button onclick="addGrowth()">
+Добавить
+</button>
+
+
+
+<div id="growth"></div>
+
+
+<canvas id="chart"></canvas>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section class="card">
+
+
+<h2>📓 Дневник</h2>
+
+
+<input id="event"
+placeholder="Событие">
+
+
+<input id="eventDate"
+type="date">
+
+
+<button onclick="addEvent()">
+Добавить
+</button>
+
+
+<div id="events"></div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="card">
+
+
+<h2>📄 Карта ребёнка</h2>
+
+
+<button onclick="exportPDF()">
+
+Скачать PDF
+
+</button>
+
+
+</section>
+
+
+
+
+</main>
+
+
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>
